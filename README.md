@@ -4,13 +4,13 @@ A modern, responsive portfolio website showcasing my skills, projects, and profe
 
 ## Features
 
-- 🎨 Clean and modern design with a responsive layout
-- 📱 Mobile-friendly with hamburger menu navigation
-- 🎯 Smooth scrolling navigation
-- 📝 Contact form for easy communication
-- 💼 Project showcase section
-- 🎓 Education and skills display
-- 🔗 Social media integration (GitHub, LinkedIn)
+- Clean and modern design with a responsive layout
+- Mobile-friendly with hamburger menu navigation
+- Smooth scrolling navigation
+- Contact form for easy communication
+- Project showcase section
+- Education and skills display
+- Social media integration (GitHub, LinkedIn)
 
 ## Technologies Used
 
